@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "timestamp": "2026-12-21T08:20:53.349041",
+  "timestamp": "2026-12-21T20:44:46.989874",
   "source": "simulated",
   "products": [
     {
@@ -11,10 +11,10 @@
       "model": "RTX 4060",
       "vram": "8GB",
       "url": "https://item.jd.com/100034567801.html",
-      "price": 2416.24,
-      "original_price": 2657.86,
+      "price": 2402.37,
+      "original_price": null,
       "in_stock": true,
-      "coupon": 176.1
+      "coupon": null
     },
     {
       "id": "100034567802",
@@ -24,9 +24,9 @@
       "model": "RTX 4060 Ti",
       "vram": "8GB",
       "url": "https://item.jd.com/100034567802.html",
-      "price": 3106.57,
-      "original_price": 3417.23,
-      "in_stock": true,
+      "price": null,
+      "original_price": null,
+      "in_stock": false,
       "coupon": null
     },
     {
@@ -37,10 +37,10 @@
       "model": "RTX 4070",
       "vram": "12GB",
       "url": "https://item.jd.com/100034567803.html",
-      "price": null,
-      "original_price": null,
-      "in_stock": false,
-      "coupon": null
+      "price": 4389.93,
+      "original_price": 4828.92,
+      "in_stock": true,
+      "coupon": 127.32
     },
     {
       "id": "100034567804",
@@ -50,9 +50,9 @@
       "model": "RTX 4070 Super",
       "vram": "12GB",
       "url": "https://item.jd.com/100034567804.html",
-      "price": null,
+      "price": 4940.65,
       "original_price": null,
-      "in_stock": false,
+      "in_stock": true,
       "coupon": null
     },
     {
@@ -63,8 +63,8 @@
       "model": "RTX 4070 Ti Super",
       "vram": "16GB",
       "url": "https://item.jd.com/100034567805.html",
-      "price": 6481.75,
-      "original_price": 7129.93,
+      "price": 6530.92,
+      "original_price": null,
       "in_stock": true,
       "coupon": null
     },
@@ -76,8 +76,8 @@
       "model": "RTX 4080 Super",
       "vram": "16GB",
       "url": "https://item.jd.com/100034567806.html",
-      "price": 8913.38,
-      "original_price": 9804.72,
+      "price": 9129.15,
+      "original_price": 10042.07,
       "in_stock": true,
       "coupon": null
     },
@@ -89,10 +89,10 @@
       "model": "RTX 4090",
       "vram": "24GB",
       "url": "https://item.jd.com/100034567807.html",
-      "price": 15174.5,
-      "original_price": 16691.95,
+      "price": 14999.8,
+      "original_price": null,
       "in_stock": true,
-      "coupon": null
+      "coupon": 178.19
     },
     {
       "id": "100034567808",
@@ -102,10 +102,10 @@
       "model": "RX 7600",
       "vram": "8GB",
       "url": "https://item.jd.com/100034567808.html",
-      "price": null,
+      "price": 2073.34,
       "original_price": null,
-      "in_stock": false,
-      "coupon": null
+      "in_stock": true,
+      "coupon": 184.69
     },
     {
       "id": "100034567809",
@@ -115,7 +115,7 @@
       "model": "RX 7700 XT",
       "vram": "12GB",
       "url": "https://item.jd.com/100034567809.html",
-      "price": 3257.93,
+      "price": 3276.02,
       "original_price": null,
       "in_stock": true,
       "coupon": null
@@ -128,8 +128,8 @@
       "model": "RX 7800 XT",
       "vram": "16GB",
       "url": "https://item.jd.com/100034567810.html",
-      "price": 3999.24,
-      "original_price": 4399.16,
+      "price": 4005.91,
+      "original_price": null,
       "in_stock": true,
       "coupon": null
     },
@@ -141,8 +141,8 @@
       "model": "RX 7900 XT",
       "vram": "20GB",
       "url": "https://item.jd.com/100034567811.html",
-      "price": 5547.72,
-      "original_price": 6102.49,
+      "price": 5469.65,
+      "original_price": 6016.61,
       "in_stock": true,
       "coupon": null
     },
@@ -154,10 +154,10 @@
       "model": "RX 7900 XTX",
       "vram": "24GB",
       "url": "https://item.jd.com/100034567812.html",
-      "price": 7542.62,
-      "original_price": null,
+      "price": 7476.94,
+      "original_price": 8224.63,
       "in_stock": true,
-      "coupon": 171.88
+      "coupon": null
     }
   ]
 }
