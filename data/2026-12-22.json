@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "timestamp": "2026-12-22T08:24:55.219417",
+  "timestamp": "2026-12-22T18:41:21.920054",
   "source": "simulated",
   "products": [
     {
@@ -11,10 +11,10 @@
       "model": "RTX 4060",
       "vram": "8GB",
       "url": "https://item.jd.com/100034567801.html",
-      "price": 2305.74,
-      "original_price": 2536.31,
+      "price": 2451.63,
+      "original_price": 2696.79,
       "in_stock": true,
-      "coupon": 89.79
+      "coupon": null
     },
     {
       "id": "100034567802",
@@ -24,10 +24,10 @@
       "model": "RTX 4060 Ti",
       "vram": "8GB",
       "url": "https://item.jd.com/100034567802.html",
-      "price": 3194.5,
-      "original_price": null,
+      "price": 3123.32,
+      "original_price": 3435.65,
       "in_stock": true,
-      "coupon": 150.15
+      "coupon": 111.51
     },
     {
       "id": "100034567803",
@@ -37,8 +37,8 @@
       "model": "RTX 4070",
       "vram": "12GB",
       "url": "https://item.jd.com/100034567803.html",
-      "price": 4338.01,
-      "original_price": null,
+      "price": 4398.7,
+      "original_price": 4838.57,
       "in_stock": true,
       "coupon": null
     },
@@ -50,9 +50,9 @@
       "model": "RTX 4070 Super",
       "vram": "12GB",
       "url": "https://item.jd.com/100034567804.html",
-      "price": 4842.64,
+      "price": null,
       "original_price": null,
-      "in_stock": true,
+      "in_stock": false,
       "coupon": null
     },
     {
@@ -63,9 +63,9 @@
       "model": "RTX 4070 Ti Super",
       "vram": "16GB",
       "url": "https://item.jd.com/100034567805.html",
-      "price": null,
-      "original_price": null,
-      "in_stock": false,
+      "price": 6509.15,
+      "original_price": 7160.07,
+      "in_stock": true,
       "coupon": null
     },
     {
@@ -76,10 +76,10 @@
       "model": "RTX 4080 Super",
       "vram": "16GB",
       "url": "https://item.jd.com/100034567806.html",
-      "price": 8851.4,
-      "original_price": null,
+      "price": 9044.26,
+      "original_price": 9948.69,
       "in_stock": true,
-      "coupon": 97.39
+      "coupon": null
     },
     {
       "id": "100034567807",
@@ -89,10 +89,10 @@
       "model": "RTX 4090",
       "vram": "24GB",
       "url": "https://item.jd.com/100034567807.html",
-      "price": 15072.17,
+      "price": 14957.14,
       "original_price": null,
       "in_stock": true,
-      "coupon": 66.54
+      "coupon": 117.22
     },
     {
       "id": "100034567808",
@@ -102,10 +102,10 @@
       "model": "RX 7600",
       "vram": "8GB",
       "url": "https://item.jd.com/100034567808.html",
-      "price": 1965.84,
-      "original_price": null,
+      "price": 2044.91,
+      "original_price": 2249.4,
       "in_stock": true,
-      "coupon": null
+      "coupon": 193.88
     },
     {
       "id": "100034567809",
@@ -115,10 +115,10 @@
       "model": "RX 7700 XT",
       "vram": "12GB",
       "url": "https://item.jd.com/100034567809.html",
-      "price": 3211.29,
-      "original_price": null,
+      "price": 3131.02,
+      "original_price": 3444.12,
       "in_stock": true,
-      "coupon": 83.73
+      "coupon": null
     },
     {
       "id": "100034567810",
@@ -128,10 +128,10 @@
       "model": "RX 7800 XT",
       "vram": "16GB",
       "url": "https://item.jd.com/100034567810.html",
-      "price": 3974.6,
-      "original_price": 4372.06,
+      "price": 3991.07,
+      "original_price": 4390.18,
       "in_stock": true,
-      "coupon": 121.4
+      "coupon": null
     },
     {
       "id": "100034567811",
@@ -141,10 +141,10 @@
       "model": "RX 7900 XT",
       "vram": "20GB",
       "url": "https://item.jd.com/100034567811.html",
-      "price": 5521.53,
-      "original_price": 6073.68,
+      "price": 5402.57,
+      "original_price": null,
       "in_stock": true,
-      "coupon": null
+      "coupon": 167.75
     },
     {
       "id": "100034567812",
@@ -154,10 +154,10 @@
       "model": "RX 7900 XTX",
       "vram": "24GB",
       "url": "https://item.jd.com/100034567812.html",
-      "price": 7459.44,
-      "original_price": 8205.38,
+      "price": 7453.97,
+      "original_price": 8199.37,
       "in_stock": true,
-      "coupon": 98.71
+      "coupon": null
     }
   ]
 }
